@@ -68,7 +68,7 @@ Av. João Naves de Ávila, 2989
 Prefere escrever? A gente responde.
 O caminho mais rápido continua sendo o WhatsApp (34) 99148-3400 . Mas se você prefere e-mail, use o formulário abaixo — sua mensagem chega direto na caixa da equipe comercial, e a resposta vem no contato que você deixar.
 Maxi Performance Chip Automotiva · Av. João Naves de Ávila, 2989 — Uberlândia/MG
-Parceiro Bosch · Rede AMPB (Mecânicos Premium Brasil) · CNPJ 19.415.180/0001-09 — Maxi Performance Chip Automotiva Ltda
+Parceiro Bosch · Rede AMPB (Mecânicos Premium Brasil) · Serviços e reprogramação: CNPJ 19.415.180/0001-09 (Maxi Performance Chip Ltda) · Venda de peças e produtos: CNPJ 49.732.835/0001-25 (Maxi Chip Performance Ltda)
 "Performance Inteligente!"
 
 ---
@@ -143,7 +143,7 @@ A Maxi Chip faz isso há 12 anos
 A Maxi Performance Chip Automotiva é especialista em performance e reparação automotiva desde 2013. São 12 anos liberando o potencial de carros e máquinas com tecnologia de nível concessionária.
 Cada Arquivo Autoral é desenvolvido em dinamômetro pelo nosso engenheiro e feito um a um para cada modelo. Nada de arquivo clonado. Fazemos parte da Rede AMPB (Mecânicos Premium Brasil). E assumimos responsabilidade técnica pelo que entregamos.
 Rede AMPB · Mecânicos Premium Brasil ↗
-1.250+ máquinas reprogramadas
+1.500+ máquinas reprogramadas
 100% reversível · a ECU volta ao original
 Arquivo autoral · desenvolvido em dinamômetro
 As perguntas que todo mundo faz
@@ -476,7 +476,7 @@ Não. Atendimento 100% na fazenda — ou onde a máquina estiver. Nós vamos at�
 O valor depende da necessidade e do tipo de software da sua máquina. Mas para você ter referência: temos casos com retorno do investimento em menos de 100 horas de trabalho da máquina.
 De modo geral, praticamente toda máquina agrícola semi-eletrônica ou eletrônica pode ser reprogramada. Máquina com bomba injetora mecânica, não. Na dúvida, me chama com o modelo que eu confirmo na hora.
 Remap agrícola reduz mesmo o consumo de diesel?
-Nos casos reais medidos aqui da página: Case IH Puma 205 caiu de R$ 28,72 para R$ 18,38 por hectare no plantio, pulverizador foi de 0,78 para 0,63 L/ha e colheitadeira de 62 para 51 L/h. O resultado varia com a máquina, o implemento e a operação — por isso analisamos o seu caso antes e te dizemos exatamente o que dá para ganhar.
+Nos casos reais medidos aqui da página: Case IH Puma 205 caiu de R$ 30,97 para R$ 19,59 por hectare no plantio, pulverizador foi de 0,78 para 0,63 L/ha e colheitadeira de 74 para 64 L/h. O resultado varia com a máquina, o implemento e a operação — por isso analisamos o seu caso antes e te dizemos exatamente o que dá para ganhar.
 Qual a diferença entre chip de potência e reprogramação?
 Chip externo, em máquina agrícola, faz uma coisa só: aumenta a injeção de combustível no rail (a linha que alimenta os bicos). Trator moderno exige um equilíbrio muito maior do que isso — por isso não trabalhamos com chip no agro. A reprogramação ajusta o software da própria controladora, sob medida para o seu modelo e a sua operação — e 100% reversível .
 Quais marcas vocês reprogramam?
@@ -514,7 +514,7 @@ O valor depende da necessidade e do tipo de software da máquina. Como referênc
 De modo geral, praticamente toda máquina agrícola semi-eletrônica ou eletrônica pode ser reprogramada. Máquina com bomba injetora mecânica, não. Na dúvida, envie o modelo no WhatsApp (34) 99148-3400.
 
 **Remap agrícola reduz mesmo o consumo de diesel?**
-Nos casos reais medidos pela Maxi Agro: Case IH Puma 205 caiu de R$ 28,72 para R$ 18,38 por hectare no plantio, pulverizador foi de 0,78 para 0,63 L/ha e colheitadeira de 62 para 51 L/h. O resultado varia com a máquina, o implemento e a operação — o caso é analisado antes.
+Nos casos reais medidos pela Maxi Agro: Case IH Puma 205 caiu de R$ 30,97 para R$ 19,59 por hectare no plantio, pulverizador foi de 0,78 para 0,63 L/ha e colheitadeira de 74 para 64 L/h. O resultado varia com a máquina, o implemento e a operação — o caso é analisado antes.
 
 **Qual a diferença entre chip de potência e reprogramação?**
 Chip externo, em máquina agrícola, faz uma coisa só: aumenta a injeção de combustível no rail (a linha que alimenta os bicos). Trator moderno exige um equilíbrio muito maior do que isso — por isso a Maxi Agro não trabalha com chip no agro. A reprogramação ajusta o software da própria controladora, sob medida para o modelo e a operação — e 100% reversível.

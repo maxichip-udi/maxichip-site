@@ -111,6 +111,10 @@ nav .container{display:flex;align-items:center;justify-content:space-between;hei
 .stat .n{font-family:'Barlow Condensed',sans-serif;font-size:48px;font-weight:800;color:var(--vermelho);line-height:1}
 .stat .l{font-size:13.5px;color:var(--cinza);margin-top:8px}
 @media(max-width:860px){.stats .container{grid-template-columns:repeat(2,1fr)}}
+.manifesto{padding:46px 0;text-align:center;border-bottom:1px solid var(--borda)}
+.manifesto .m-line{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;font-size:clamp(30px,6vw,58px);line-height:1.05;letter-spacing:.01em;margin:0}
+.manifesto .m-line span{display:inline-block;margin:0 .18em}
+.manifesto .m-sub{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza);margin-top:14px}
 
 /* ===== STORY ===== */
 .story{background:#000}
@@ -268,17 +272,25 @@ footer a:hover{color:var(--vermelho)}
 <div class="stats">
   <div class="container">
     <div class="stat reveal"><div class="n" data-count="12" data-suffix=" anos">12 anos</div><div class="l">de Maxi Chip liberando potência com segurança</div></div>
-    <div class="stat reveal"><div class="n" data-count="1250" data-suffix="+">1.250+</div><div class="l">máquinas e motores já reprogramados</div></div>
+    <div class="stat reveal"><div class="n" data-count="1500" data-suffix="+">1.500+</div><div class="l">máquinas e motores já reprogramados</div></div>
     <div class="stat reveal"><div class="n">1 a 1</div><div class="l">cada arquivo desenvolvido em dinamômetro, sem clonagem</div></div>
     <div class="stat reveal"><div class="n">100%</div><div class="l">reversível — a ECU sempre pode voltar ao original</div></div>
   </div>
 </div>
 
+<!-- MANIFESTO (frase da camiseta) -->
+<section class="manifesto" aria-label="Manifesto Maxi Chip">
+  <div class="container reveal">
+    <p class="m-line"><span>+ Potência.</span><span>+ Torque.</span><span class="red">+ Sorrisos.</span></p>
+    <p class="m-sub">Arquivo autoral · desenvolvido em dinamômetro · 100% reversível</p>
+  </div>
+</section>
+
 <!-- MECANISMO -->
 <section class="story" id="mecanismo">
   <div class="container">
     <div class="reveal">
-      <div class="tag">Como funciona</div>
+      <div class="tag">A matemática explica nossa engenharia</div>
       <h2>O que separa uma reprogramação que dá força do "chipzinho" que <span class="red">queima o motor</span> e te deixa na mão?</h2>
       <p>Uma palavra: <strong>autoria</strong>.</p>
       <p>O <strong>Arquivo Autoral Maxi Chip</strong> é desenvolvido em dinamômetro, pelo nosso engenheiro, e feito um a um para o modelo do SEU carro. Não é arquivo clonado, copiado de um genérico e jogado em qualquer motor (ctrl+c / ctrl+v).</p>
@@ -420,7 +432,7 @@ footer a:hover{color:var(--vermelho)}
       <p>Cada Arquivo Autoral é desenvolvido em dinamômetro pelo nosso engenheiro e feito um a um para cada modelo. Nada de arquivo clonado. Fazemos parte da <strong>Rede AMPB</strong> (Mecânicos Premium Brasil). E assumimos responsabilidade técnica pelo que entregamos.</p>
       <div class="badge-grid">
         <a class="badge-pill" href="https://www.mecanicospremium.com/membros" target="_blank" rel="noopener"><b>Rede AMPB</b> · Mecânicos Premium Brasil ↗</a>
-        <div class="badge-pill"><b>1.250+</b> máquinas reprogramadas</div>
+        <div class="badge-pill"><b>1.500+</b> máquinas reprogramadas</div>
         <div class="badge-pill"><b>100% reversível</b> · a ECU volta ao original</div>
         <div class="badge-pill"><b>Arquivo autoral</b> · desenvolvido em dinamômetro</div>
       </div>
@@ -535,7 +547,7 @@ footer a:hover{color:var(--vermelho)}
   "parentOrganization": {
     "@type": "Organization",
     "name": "Maxi Performance Chip Automotiva",
-    "legalName": "Maxi Performance Chip Automotiva Ltda",
+    "legalName": "Maxi Performance Chip Ltda",
     "url": "https://maxichip.com.br/"
   },
   "sameAs": [
