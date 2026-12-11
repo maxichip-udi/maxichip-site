@@ -46,6 +46,11 @@ src="https://www.facebook.com/tr?id=1613732713665950&ev=PageView&noscript=1"/></
 @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/dm-sans-40fe3cf7.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/dm-sans-40fe3cf7.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/dm-sans-40fe3cf7.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Barlow Condensed Fallback'; font-weight: 400 500; src: local('Arial'), local('Helvetica'), local('Roboto'); size-adjust: 81.48%; ascent-override: 122.74%; descent-override: 24.55%; line-gap-override: 0.00%; }
+@font-face { font-family: 'Barlow Condensed Fallback'; font-weight: 600 800; src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Bold'), local('Roboto Bold'); size-adjust: 75.93%; ascent-override: 131.70%; descent-override: 26.34%; line-gap-override: 0.00%; }
+@font-face { font-family: 'Bebas Neue Fallback'; font-weight: 400; src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Bold'), local('Roboto Bold'); size-adjust: 56.41%; ascent-override: 159.56%; descent-override: 53.19%; line-gap-override: 0.00%; }
+@font-face { font-family: 'DM Sans Fallback'; font-weight: 300 500; src: local('Arial'), local('Helvetica'), local('Roboto'); size-adjust: 105.19%; ascent-override: 94.31%; descent-override: 29.47%; line-gap-override: 0.00%; }
+@font-face { font-family: 'DM Sans Fallback'; font-weight: 600 700; src: local('Arial Bold'), local('Arial-BoldMT'), local('Roboto Bold'); size-adjust: 98.03%; ascent-override: 101.20%; descent-override: 31.62%; line-gap-override: 0.00%; }
 </style>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/barlow-condensed-f60870fc.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-3c5f3ae6.woff2" crossorigin>
@@ -58,16 +63,16 @@ src="https://www.facebook.com/tr?id=1613732713665950&ev=PageView&noscript=1"/></
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
-  body { background: var(--black); color: var(--text); font-family: 'DM Sans', sans-serif; line-height: 1.6; overflow-x: hidden; }
-  h1, h2, h3 { font-family: 'Bebas Neue', sans-serif; font-weight: 400; letter-spacing: 1px; }
+  body { background: var(--black); color: var(--text); font-family: 'DM Sans','DM Sans Fallback', sans-serif; line-height: 1.6; overflow-x: hidden; }
+  h1, h2, h3 { font-family: 'Bebas Neue','Bebas Neue Fallback', sans-serif; font-weight: 400; letter-spacing: 1px; }
   img { display: block; max-width: 100%; }
   a { color: inherit; text-decoration: none; }
   .wrap { max-width: 1140px; margin: 0 auto; padding: 0 22px; }
-  .btn { display: inline-block; background: var(--red); color: #fff; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 1.05rem; letter-spacing: 1.5px; text-transform: uppercase; padding: 15px 34px; border-radius: 4px; transition: background .2s, transform .2s, box-shadow .2s; }
+  .btn { display: inline-block; background: var(--red); color: #fff; font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; font-weight: 600; font-size: 1.05rem; letter-spacing: 1.5px; text-transform: uppercase; padding: 15px 34px; border-radius: 4px; transition: background .2s, transform .2s, box-shadow .2s; }
   .btn:hover { background: var(--red-h); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(253,8,3,.28); }
   .btn-ghost { background: transparent; border: 1px solid var(--line-2); color: var(--text); }
   .btn-ghost:hover { background: rgba(255,255,255,.04); border-color: var(--red); box-shadow: none; }
-  .sec-tag { font-family: 'Barlow Condensed', sans-serif; color: var(--red); letter-spacing: 3px; text-transform: uppercase; font-size: .95rem; font-weight: 600; }
+  .sec-tag { font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; color: var(--red); letter-spacing: 3px; text-transform: uppercase; font-size: .95rem; font-weight: 600; }
   h2 { font-size: clamp(2rem, 5vw, 3.1rem); margin: 8px 0 38px; color: var(--white); }
   section { padding: 84px 0; }
 
@@ -75,7 +80,7 @@ src="https://www.facebook.com/tr?id=1613732713665950&ev=PageView&noscript=1"/></
   nav { position: sticky; top: 0; z-index: 50; background: rgba(0,0,0,.9); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
   .nav-in { display: flex; align-items: center; justify-content: space-between; padding: 13px 22px; max-width: 1140px; margin: 0 auto; }
   .nav-in img { height: 54px; }
-  .nav-links { display: flex; gap: 26px; align-items: center; font-family: 'Barlow Condensed', sans-serif; font-size: 1rem; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+  .nav-links { display: flex; gap: 26px; align-items: center; font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; font-size: 1rem; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
   .nav-links a:hover { color: #fff; }
   .nav-links .btn { padding: 9px 20px; font-size: .95rem; color: #fff; }
   /* Logo dos bracos com marca propria — so nos cards (Maxi DNA + Maxi Agro) */
@@ -94,7 +99,7 @@ src="https://www.facebook.com/tr?id=1613732713665950&ev=PageView&noscript=1"/></
   .hero-bg { position: absolute; inset: 0; background: url('img/fachada-noturna-frota-01.webp') center/cover no-repeat; transform: scale(1.05); }
   .hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.72) 0%, rgba(0,0,0,.55) 45%, rgba(0,0,0,.9) 100%); }
   .hero .wrap { position: relative; z-index: 2; width: 100%; padding-top: 60px; padding-bottom: 60px; }
-  .hero .eyebrow { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 4px; text-transform: uppercase; color: #d8d8d8; font-size: .92rem; font-weight: 500; margin-bottom: 18px; }
+  .hero .eyebrow { font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; letter-spacing: 4px; text-transform: uppercase; color: #d8d8d8; font-size: .92rem; font-weight: 500; margin-bottom: 18px; }
   .hero .eyebrow b { color: var(--red); font-weight: 700; }
   .hero h1 { font-size: clamp(2.9rem, 8vw, 5.4rem); line-height: .98; color: #fff; text-shadow: 0 4px 30px rgba(0,0,0,.6); }
   .hero h1 span { color: var(--red); }
@@ -106,8 +111,8 @@ src="https://www.facebook.com/tr?id=1613732713665950&ev=PageView&noscript=1"/></
   .numbers .wrap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
   .num { padding: 30px 10px; text-align: center; border-left: 1px solid var(--line); }
   .num:first-child { border-left: none; }
-  .num b { display: block; font-family: 'Bebas Neue', sans-serif; font-size: 2.4rem; color: #fff; line-height: 1; }
-  .num span { font-family: 'Barlow Condensed', sans-serif; font-size: .9rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); display: block; margin-top: 6px; }
+  .num b { display: block; font-family: 'Bebas Neue','Bebas Neue Fallback', sans-serif; font-size: 2.4rem; color: #fff; line-height: 1; }
+  .num span { font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; font-size: .9rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); display: block; margin-top: 6px; }
   @media (max-width: 720px) { .numbers .wrap { grid-template-columns: 1fr 1fr; } .num:nth-child(3) { border-left: none; } .num { border-top: 1px solid var(--line); } .num:nth-child(-n+2) { border-top: none; } }
 
   /* QUEM SOMOS / PROVA */
@@ -117,7 +122,7 @@ src="https://www.facebook.com/tr?id=1613732713665950&ev=PageView&noscript=1"/></
   .prova-txt .selo { display: flex; align-items: center; gap: 16px; margin-top: 26px; padding: 16px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; max-width: 460px; }
   .prova-txt .selo img { height: 56px; width: auto; border-radius: 4px; }
   .prova-txt .selo span { font-size: .95rem; color: var(--text); }
-  .prova-txt .selo b { color: #fff; font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1px; text-transform: uppercase; display: block; font-size: 1.02rem; }
+  .prova-txt .selo b { color: #fff; font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; letter-spacing: 1px; text-transform: uppercase; display: block; font-size: 1.02rem; }
   .prova-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .prova-imgs img { width: 100%; height: 100%; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); aspect-ratio: 4/3; }
   .prova-imgs .tall { grid-row: span 2; aspect-ratio: 3/4; }
@@ -130,14 +135,14 @@ src="https://www.facebook.com/tr?id=1613732713665950&ev=PageView&noscript=1"/></
   .card .ph { position: relative; aspect-ratio: 16/10; overflow: hidden; }
   .card .ph img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
   .card:hover .ph img { transform: scale(1.06); }
-  .card .ph .tag { position: absolute; top: 12px; left: 12px; background: rgba(0,0,0,.78); color: #fff; font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; text-transform: uppercase; font-size: .72rem; padding: 5px 11px; border-radius: 3px; border: 1px solid var(--line-2); }
+  .card .ph .tag { position: absolute; top: 12px; left: 12px; background: rgba(0,0,0,.78); color: #fff; font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; letter-spacing: 1.5px; text-transform: uppercase; font-size: .72rem; padding: 5px 11px; border-radius: 3px; border: 1px solid var(--line-2); }
   .card .ph .tag.new { background: var(--red); border-color: var(--red); }
   .card .bd { padding: 26px 24px 28px; display: flex; flex-direction: column; flex: 1; }
   .card h3 { font-size: 1.55rem; margin-bottom: 10px; color: #fff; }
   .card h3 em { color: var(--red); font-style: normal; }
   .card p { color: var(--muted); font-size: .98rem; flex: 1; }
-  .card .meta { margin: 14px 0 18px; font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1px; color: #fff; font-size: 1rem; }
-  .card a.link { color: var(--red); font-weight: 700; font-size: .95rem; font-family: 'Barlow Condensed', sans-serif; letter-spacing: .5px; }
+  .card .meta { margin: 14px 0 18px; font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; letter-spacing: 1px; color: #fff; font-size: 1rem; }
+  .card a.link { color: var(--red); font-weight: 700; font-size: .95rem; font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; letter-spacing: .5px; }
   .card a.link:hover { color: var(--red-h); }
   .card a.link + a.link { margin-top: 6px; display: inline-block; }
 
@@ -153,7 +158,7 @@ src="https://www.facebook.com/tr?id=1613732713665950&ev=PageView&noscript=1"/></
   .diff-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 46px; align-items: center; }
   .diff-items { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .diff-item { border-left: 3px solid var(--red); padding: 4px 0 4px 16px; }
-  .diff-item b { display: block; color: #fff; font-family: 'Barlow Condensed', sans-serif; font-size: 1.12rem; letter-spacing: 1px; text-transform: uppercase; }
+  .diff-item b { display: block; color: #fff; font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; font-size: 1.12rem; letter-spacing: 1px; text-transform: uppercase; }
   .diff-item span { color: var(--muted); font-size: .92rem; }
   .diff-img { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-content: start; }
   .diff-img img { width: 100%; height: 100%; border-radius: 10px; border: 1px solid var(--line); aspect-ratio: 3/4; object-fit: cover; }
@@ -168,26 +173,26 @@ src="https://www.facebook.com/tr?id=1613732713665950&ev=PageView&noscript=1"/></
   .mvv-vsub { font-size: 1.5rem; color: var(--white); margin-bottom: 22px; letter-spacing: 1px; }
   .vals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 22px; }
   .val { border-left: 3px solid var(--red); padding: 6px 0 6px 16px; }
-  .val b { display: block; color: #fff; font-family: 'Barlow Condensed', sans-serif; font-size: 1.1rem; letter-spacing: 1px; text-transform: uppercase; }
+  .val b { display: block; color: #fff; font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; font-size: 1.1rem; letter-spacing: 1px; text-transform: uppercase; }
   .val span { color: var(--muted); font-size: .92rem; }
   @media (max-width: 860px) { .mvv-top { grid-template-columns: 1fr; } .vals { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 480px) { .vals { grid-template-columns: 1fr; } }
 
   /* SOBRE (quote) */
   .sobre { background: var(--black); }
-  .sobre .quote { border-left: 3px solid var(--red); padding-left: 22px; color: #fff; font-style: italic; font-size: 1.25rem; max-width: 760px; font-family: 'DM Sans', sans-serif; }
+  .sobre .quote { border-left: 3px solid var(--red); padding-left: 22px; color: #fff; font-style: italic; font-size: 1.25rem; max-width: 760px; font-family: 'DM Sans','DM Sans Fallback', sans-serif; }
 
   /* CONTATO + MAPA */
   .contato { background: var(--dark); border-top: 1px solid var(--line); }
   .contato-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: stretch; }
   .info-list { display: grid; gap: 22px; align-content: start; }
-  .info-list .it b { color: #fff; display: block; font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; text-transform: uppercase; font-size: .85rem; margin-bottom: 4px; }
+  .info-list .it b { color: #fff; display: block; font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; letter-spacing: 1.5px; text-transform: uppercase; font-size: .85rem; margin-bottom: 4px; }
   .info-list .it span { color: var(--muted); font-size: 1.05rem; }
   .info-list .btn { margin-top: 8px; justify-self: start; }
   .mapa { position: relative; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); min-height: 320px; background: var(--card); }
   .mapa iframe { position: relative; z-index: 1; width: 100%; height: 100%; min-height: 320px; border: 0; filter: grayscale(.35); }
   .mapa .mapa-fb { position: absolute; z-index: 0; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 26px; }
-  .mapa .mapa-fb b { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #fff; font-size: 1.12rem; }
+  .mapa .mapa-fb b { font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #fff; font-size: 1.12rem; }
   .mapa .mapa-fb span { color: var(--muted); font-size: .95rem; }
   @media (max-width: 860px) { .contato-grid { grid-template-columns: 1fr; gap: 30px; } }
   .form-contato { margin-top: 44px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 34px 28px; }
@@ -196,8 +201,8 @@ src="https://www.facebook.com/tr?id=1613732713665950&ev=PageView&noscript=1"/></
   .form-contato .fc-intro a { color: var(--red); font-weight: 700; }
   .fc-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
   .fc-field { display: flex; flex-direction: column; gap: 7px; margin-bottom: 18px; }
-  .fc-field label { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; text-transform: uppercase; font-size: .85rem; font-weight: 600; color: #fff; }
-  .fc-field input, .fc-field textarea { background: var(--dark); border: 1px solid var(--line-2); border-radius: 6px; padding: 13px 14px; color: var(--text); font-family: 'DM Sans', sans-serif; font-size: 1rem; min-height: 48px; width: 100%; }
+  .fc-field label { font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; letter-spacing: 1.5px; text-transform: uppercase; font-size: .85rem; font-weight: 600; color: #fff; }
+  .fc-field input, .fc-field textarea { background: var(--dark); border: 1px solid var(--line-2); border-radius: 6px; padding: 13px 14px; color: var(--text); font-family: 'DM Sans','DM Sans Fallback', sans-serif; font-size: 1rem; min-height: 48px; width: 100%; }
   .fc-field textarea { resize: vertical; min-height: 130px; }
   .fc-field input:focus, .fc-field textarea:focus { outline: none; border-color: var(--red); }
   .fc-field input::placeholder, .fc-field textarea::placeholder { color: #777; }
@@ -210,7 +215,7 @@ src="https://www.facebook.com/tr?id=1613732713665950&ev=PageView&noscript=1"/></
   /* FOOTER */
   footer { padding: 40px 0; border-top: 1px solid var(--line); text-align: center; color: #666; font-size: .85rem; line-height: 1.95; background: var(--black); }
   footer img { height: 34px; opacity: .9; margin-bottom: 14px; display: inline-block; }
-  footer .fnav { margin: 4px 0 14px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); font-size: .9rem; }
+  footer .fnav { margin: 4px 0 14px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; font-family: 'Barlow Condensed','Barlow Condensed Fallback', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); font-size: .9rem; }
   footer .fnav a:hover { color: #fff; }
 
   .reveal { opacity: 0; transform: translateY(20px); transition: opacity .6s, transform .6s; }
